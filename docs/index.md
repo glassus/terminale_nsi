@@ -3,6 +3,12 @@
     Voir [cette page](./T7_Divers/2_VM/cours.md){. target="_blank"} 
 #}
 
+Décembre est le mois d'[Advent of Code](https://adventofcode.com/2026){. target="_blank"} !
+![image](data/aoc2024.png){: .center width=20%}
+
+- [Conseils pour bien démarrer](https://glassus.github.io/terminale_nsi/T7_Divers/9_AOC/cours/){. target="_blank"}
+- Vous pouvez retrouver mes solutions (quand elles existent...) à [cette adresse](https://github.com/glassus/aoc2026){. target="_blank"}
+
 !!! note ":star: Thème en cours d'étude :star: "
     - [Modèle relationnel : exercices](T4_Bases_de_donnees/4.1_Modele_relationnel/exercices/)
     - [Modèle relationnel : cours](T4_Bases_de_donnees/4.1_Modele_relationnel/cours/)
