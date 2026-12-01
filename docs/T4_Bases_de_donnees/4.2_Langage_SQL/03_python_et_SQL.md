@@ -73,7 +73,7 @@ Les différentes valeurs sont stockées au préalable dans une liste de tuples.
     
 
     {{
-    correction(True,
+    correction(False,
     """
     ??? success \"Correction\" 
         ```python linenums='1'
@@ -273,7 +273,7 @@ Reprendre le mini-projet précédent, en rendant possible à l'utilisateur de re
 
 
 {{
-correction(True,
+correction(False,
 """
 ??? success \"Correction\" 
     ```python
@@ -354,7 +354,7 @@ Idéalement le mot de passe ne sera pas conservé en clair mais haché.
 #}
 
 {{
-correction(True,
+correction(False,
 """
 ??? success \"Correction\" 
     ```python linenums='1'
