@@ -10,14 +10,19 @@ Décembre est le mois d'[Advent of Code](https://adventofcode.com/2026){. target
 - Vous pouvez retrouver mes solutions (quand elles existent...) à [cette adresse](https://github.com/glassus/aoc2026){. target="_blank"}
 
 !!! note ":star: Thème en cours d'étude :star: "
+    - [Langage SQL : exercices Python/SQL](T4_Bases_de_donnees/4.2_Langage_SQL/03_python_et_SQL/)
+    - [Langage SQL : exercices débranchés](T4_Bases_de_donnees/4.2_Langage_SQL/02_exercices_ecrit/)
+    - [Langage SQL : exercices interactifs](T4_Bases_de_donnees/4.2_Langage_SQL/02_exercices_inter/)
+    - [Langage SQL : cours](T4_Bases_de_donnees/4.2_Langage_SQL/cours/)
     - [Modèle relationnel : exercices](T4_Bases_de_donnees/4.1_Modele_relationnel/exercices/)
     - [Modèle relationnel : cours](T4_Bases_de_donnees/4.1_Modele_relationnel/cours/)
-    - [Listes / piles / files : cours](T1_Structures_de_donnees/1.1_Listes_Piles_Files/cours/)
-    - [Listes / piles / files : exercices](T1_Structures_de_donnees/1.1_Listes_Piles_Files/exercices/)
+
 
 
 
 ### *Thèmes déjà traités*
+- [Listes / piles / files : cours](T1_Structures_de_donnees/1.1_Listes_Piles_Files/cours/)
+- [Listes / piles / files : exercices](T1_Structures_de_donnees/1.1_Listes_Piles_Files/exercices/)
 - [Récursivité](T2_Programmation/2.2_Recursivite/cours/) 
 - [Exercices sur la récursivité](T2_Programmation/2.2_Recursivite/exercices/) 
 - [TP d'introduction à la POO](T2_Programmation/2.1_Programmation_Orientee_Objet/TP/) 
