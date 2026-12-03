@@ -233,7 +233,7 @@
     **Q3.** Travail sur JOIN, (base de données Euro2012) :arrow_right: [ici](https://sqlzoo.net/wiki/The_JOIN_operation){. target="_blank"}.
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction\" 
         ```SQL
@@ -248,7 +248,8 @@
 
         Show matchid and player name for all goals scored by Germany.
         */
-        SELECT matchid, player FROM goal
+        SELECT matchid, player 
+        FROM goal
         WHERE teamid = 'GER'
 
         --#2
@@ -267,11 +268,12 @@
 
         SELECT *
           FROM game JOIN goal ON (id=matchid)
-        Show the player, teamid and mdate and for every German goal. teamid='GER'
+        Show the player, teamid, stadium and mdate and for every German goal. teamid='GER'
         */
-        SELECT player, teamid, mdate
+        SELECT player, teamid,stadium, mdate
         FROM game
-          JOIN goal ON (id=matchid AND teamid='GER')
+        JOIN goal ON game.id=goal.matchid 
+        WHERE teamid='GER'
 
         --#4
         /*
@@ -281,7 +283,8 @@
         */
         SELECT team1, team2, player
         FROM game
-          JOIN goal ON (id=matchid AND player LIKE 'Mario%')
+        JOIN goal ON game.id=goal.matchid 
+        WHERE player LIKE 'Mario%'
 
         --#5
         /*
@@ -291,7 +294,8 @@
         */
         SELECT player, teamid, coach, gtime
         FROM goal
-          JOIN eteam ON (teamid=id AND gtime<=10)
+        JOIN eteam ON goal.teamid=eteam.id 
+        WHERE gtime<=10
 
         --#6
         /*
@@ -304,7 +308,8 @@
         */
         SELECT mdate, teamname
         FROM game
-          JOIN eteam ON (team1=eteam.id AND coach LIKE '%Santos')
+        JOIN eteam ON game.team1=eteam.id 
+        WHERE coach LIKE '%Santos')
 
         --#7
         /*
