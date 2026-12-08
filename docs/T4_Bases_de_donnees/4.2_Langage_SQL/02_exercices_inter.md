@@ -646,11 +646,11 @@
 
         **Q16**. Affichez une seule fois le nom et l'immatriculation des véhicules ayant déjà été loués.
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
-            SELECT DISTINCT nom, immatriculation 
+            SELECT DISTINCT Vehicules.nom, Vehicules.immatriculation 
             FROM Locations
             JOIN Vehicules ON Locations.vehicule = Vehicules.immatriculation
             ```            
