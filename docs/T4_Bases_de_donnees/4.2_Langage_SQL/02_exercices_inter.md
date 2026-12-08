@@ -519,7 +519,7 @@
 
         **Q8**.  Quel est le kilométrage maximum des véhicules ?
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
