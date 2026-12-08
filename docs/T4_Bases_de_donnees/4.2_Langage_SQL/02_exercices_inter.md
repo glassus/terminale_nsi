@@ -406,7 +406,7 @@
         **Q1**. Visualisez toute la relation ```Agences```
 
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
