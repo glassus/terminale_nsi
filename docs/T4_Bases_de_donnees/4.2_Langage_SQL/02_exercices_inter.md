@@ -489,11 +489,11 @@
 
         **Q6**. Déterminez l'âge minimum et maximum de vos véhicules.
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
-            SELECT MAX(age), MIN(age) 
+            SELECT MIN(age), MAX(age)
             FROM Vehicules
             ```        
         """
