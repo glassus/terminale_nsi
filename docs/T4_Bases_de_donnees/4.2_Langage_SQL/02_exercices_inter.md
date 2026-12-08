@@ -504,7 +504,7 @@
 
         **Q7**. Quels sont la marque et le modèle de votre dernière acquisition qui date de trois mois ?
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
