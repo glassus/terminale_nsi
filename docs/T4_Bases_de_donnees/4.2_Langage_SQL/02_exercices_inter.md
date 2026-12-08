@@ -582,7 +582,7 @@
 
         **Q12**. Déterminez le nombre de locations effectuées avec changement d'agence
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
