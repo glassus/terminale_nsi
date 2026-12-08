@@ -567,7 +567,7 @@
 
         **Q11**. Visualisez toute la relation Locations. 
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
