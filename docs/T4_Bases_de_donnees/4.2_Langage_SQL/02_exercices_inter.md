@@ -662,14 +662,14 @@
 
         **Q17**. Affichez les locations du véhicule immatriculé AB-224-BA en précisant le nom de l'agence de départ ainsi que la ville de départ dans l'ordre chronologique des locations.
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
             SELECT Agences.nom, Agences.ville, Locations.* 
             FROM Locations
             JOIN Agences ON Locations.depart = Agences.id
-            WHERE vehicule = 'AB-224-BA'
+            WHERE Locations.vehicule = 'AB-224-BA'
             ORDER BY Locations.date
             ```            
         """
