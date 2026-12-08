@@ -421,7 +421,7 @@
         **Q2**. Listez uniquement les noms des agences et de leur ville.
 
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
