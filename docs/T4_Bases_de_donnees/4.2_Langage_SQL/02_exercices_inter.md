@@ -614,7 +614,7 @@
 
         **Q14**. Listez toutes les locations en y associant les caractéristiques du véhicule
         {{
-        correction(False,
+        correction(True,
         """
         ??? success \"Correction\" 
             ```sql
