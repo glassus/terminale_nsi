@@ -449,7 +449,7 @@ L'objectif est de créer la table suivante :
 
 #### 2.1 Exemple 15 
 
-*La création d'une table n'est pas explicitement au programme de NSI. Personne ne sait vraiment pourquoi*
+*La création d'une table n'est pas explicitement au programme de NSI. Personne ne sait vraiment pourquoi...*
 
 !!! note "Création d'une table : CREATE TABLE :heart:"
     - **Commande :** 
