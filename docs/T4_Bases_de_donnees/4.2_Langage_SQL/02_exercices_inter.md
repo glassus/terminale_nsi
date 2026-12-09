@@ -722,10 +722,10 @@
 
 
     **Q3**. Combien de pénaltys ont été marqués ?
-
+ 
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction\" 
         ```sql
