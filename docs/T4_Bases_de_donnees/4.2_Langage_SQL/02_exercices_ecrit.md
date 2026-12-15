@@ -236,9 +236,9 @@
 
     **Q5**. Quelle requête permet d'avoir le prix moyen de ces ampoules ?
 
-    
+      
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction \"
         ```SQL
