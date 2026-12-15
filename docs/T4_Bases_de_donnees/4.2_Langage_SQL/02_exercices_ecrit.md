@@ -308,7 +308,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q1.b.\"
         - Contrainte d'intégrité de domaine :  l'attribut Prix doit être un nombre entier.
