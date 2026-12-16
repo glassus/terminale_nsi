@@ -453,7 +453,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q2.c.\"
         ```SQL
@@ -467,7 +467,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q3.a.\"
         Cette requête va afficher tous les renseignements sur les mesures datées du 30 octobre 2021.
@@ -476,7 +476,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q3.b.\"
         ```SQL
@@ -488,7 +488,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q4.a.\"
         Cette requête va renvoyer tous les renseignements sur les centres dont la latitude est la latitude minimale de tous les centres.
@@ -497,7 +497,7 @@
     }}
     
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q4.b.\"
         ```SQL
