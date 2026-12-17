@@ -19,6 +19,9 @@ Décembre est le mois d'[Advent of Code](https://adventofcode.com/2026){. target
 
 
 
+[https://youtu.be/PvpeSYVNVrE](https://youtu.be/PvpeSYVNVrE){. target="_blank"}
+
+
 
 ### *Thèmes déjà traités*
 - [Listes / piles / files : cours](T1_Structures_de_donnees/1.1_Listes_Piles_Files/cours/)
