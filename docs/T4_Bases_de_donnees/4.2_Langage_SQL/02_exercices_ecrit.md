@@ -642,7 +642,7 @@
     }}
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q3.c.\"
         ```SQL
@@ -654,14 +654,13 @@
     }}
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q4.\"
         ```SQL
-        SELECT morceaux.titre
-        FROM morceaux
-        JOIN interpretes ON interpretes.id_interprete = morceaux.id_interprete
-        WHERE interpretes.pays = \"États-Unis\"
+        SELECT nom
+        FROM interpretes
+        WHERE pays = \"États-Unis\"
         ```
     """
     )
